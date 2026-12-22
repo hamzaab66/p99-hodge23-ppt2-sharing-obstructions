@@ -1,0 +1,185 @@
+=== 1. PURE-STDLIB ZERO-FLOAT VERIFIER (-B, -BO, -BOO) ===
+======================================================================
+PURE-STDLIB ZERO-FLOAT VERIFIER (Problem 99 / Hodge (2+3=5) Package)
+Python 3.12.16 | Optimize flag: 0 | Dir: /home/antigravity/openrsi/p99/submission_pkg/submission
+======================================================================
+
+======================================================================
+THEOREM 1: HODGE (2+3=5) NON-EB FAMILY, S_15 GALOIS & d=16/17 SQUARE
+======================================================================
+[T1.1 PASS] Exact integer symmetry M_i^T M_j = M_j^T M_i verified (max|entry|=24).
+[T1.2 PASS] Exact det(C_5) = -20474916615172622389282435584 != 0 -> zero rank-loss points at infinity (x_0=0).
+[T1.3 PASS] Exact T_x1 T_x2 = T_x2 T_x1 & all 6 minors vanish -> Q[x1,x2]/I = Q^15 (no deg<=4 vanishes).
+[T1.4 PASS] Exact squarefree deg-15 F(t) over Q; good primes p=103:[15], p=53:[1,14], p=73:[1,2,5,7] => Gal(F/Q) = S_15.
+[T1.5 PASS] Exact rational LDL^T: J_1 (rk=15/60), J_2 (rk=20/100), Z_{6x10} (rk=45/60, ker=15) PSD & T-invariant PPT.
+[T1.6 PASS] Exact symbolic kernel identity Z_{6x10} * V_{60x15} = 0 (rank 15 = dim ker Z) -> ZERO product vectors in ran(Z)!
+[T1.7 PASS] Exact rational LDL^T confirms H_1 >> 0, H_2 >> 0, G = Phi_1^*(H_2) >> 0 -> zero-leakage TP on M_10 and PPT square on M_16!
+[T1.8 PASS] Independent readback verified certificate_d11.json & certificate_d17_square.json (2.61s).
+
+======================================================================
+THEOREM 3: d <= 12 HODGE CLASSIFICATION & SUPPORT-COLLAPSE NO-GO
+======================================================================
+[T3.1 PASS] Exhaustive d <= 12 Hodge table (6 architectures); ONLY TWO beat product-vector threshold:
+            (a=3, b=5, k1=2, k2=3): 6->10->10, N=15 pts, (dA-1)+(dB-1)=14 < 15
+            (a=4, b=4, k1=2, k2=2): 10->6->10, N=20 pts, (dA-1)+(dB-1)=18 < 20
+[T3.2 PASS] Verified universal support-collapse obstruction & explicit gap across all 440 tuples (3<=a<=12, 3<=b<=10).
+
+======================================================================
+THEOREM 4: EXACT OBSTRUCTIONS TO UNIVERSAL ANTIDEGRADABILITY PROOFS
+======================================================================
+[T4a PASS] 6-term Bell-pair unital PPT channel N_ext on M_4: exact P^2=P, PT^2=PT, CCNR=3/2,
+           ALL 8 exact minimal polynomials verified (=> -(1-2/sqrt(5)) violation of 2-ext/Right-DSE/Left-DSE),
+           AND exact 36-term separable decomposition of 9*J(N_ext^2) verified!
+[T4b PASS] OpenAI Phi_1 (M_10->M_6) STRICTLY VIOLATES Right-DSE (pure-integer, 1.21s):
+           Tr(J_1^int W_int) = -1114495822 < 0; ALL 4 blocks strictly PSD, min Gershgorin margin = 2475078309 > 0!
+[T4c PASS] Multi-cut Bi-PPT obstruction verified: rho_ext (x) tau_4 is PSD & PPT across all 8 bipartitions
+           of A M_1 M_2 B while achieving Tr(W_Q rho_ext) = -1 < 0!
+
+ALL PURE-STDLIB ZERO-FLOAT CHECKS PASSED IN 6.61s!
+======================================================================
+PURE-STDLIB ZERO-FLOAT VERIFIER (Problem 99 / Hodge (2+3=5) Package)
+Python 3.12.16 | Optimize flag: 1 | Dir: /home/antigravity/openrsi/p99/submission_pkg/submission
+======================================================================
+
+======================================================================
+THEOREM 1: HODGE (2+3=5) NON-EB FAMILY, S_15 GALOIS & d=16/17 SQUARE
+======================================================================
+[T1.1 PASS] Exact integer symmetry M_i^T M_j = M_j^T M_i verified (max|entry|=24).
+[T1.2 PASS] Exact det(C_5) = -20474916615172622389282435584 != 0 -> zero rank-loss points at infinity (x_0=0).
+[T1.3 PASS] Exact T_x1 T_x2 = T_x2 T_x1 & all 6 minors vanish -> Q[x1,x2]/I = Q^15 (no deg<=4 vanishes).
+[T1.4 PASS] Exact squarefree deg-15 F(t) over Q; good primes p=103:[15], p=53:[1,14], p=73:[1,2,5,7] => Gal(F/Q) = S_15.
+[T1.5 PASS] Exact rational LDL^T: J_1 (rk=15/60), J_2 (rk=20/100), Z_{6x10} (rk=45/60, ker=15) PSD & T-invariant PPT.
+[T1.6 PASS] Exact symbolic kernel identity Z_{6x10} * V_{60x15} = 0 (rank 15 = dim ker Z) -> ZERO product vectors in ran(Z)!
+[T1.7 PASS] Exact rational LDL^T confirms H_1 >> 0, H_2 >> 0, G = Phi_1^*(H_2) >> 0 -> zero-leakage TP on M_10 and PPT square on M_16!
+[T1.8 PASS] Independent readback verified certificate_d11.json & certificate_d17_square.json (2.57s).
+
+======================================================================
+THEOREM 3: d <= 12 HODGE CLASSIFICATION & SUPPORT-COLLAPSE NO-GO
+======================================================================
+[T3.1 PASS] Exhaustive d <= 12 Hodge table (6 architectures); ONLY TWO beat product-vector threshold:
+            (a=3, b=5, k1=2, k2=3): 6->10->10, N=15 pts, (dA-1)+(dB-1)=14 < 15
+            (a=4, b=4, k1=2, k2=2): 10->6->10, N=20 pts, (dA-1)+(dB-1)=18 < 20
+[T3.2 PASS] Verified universal support-collapse obstruction & explicit gap across all 440 tuples (3<=a<=12, 3<=b<=10).
+
+======================================================================
+THEOREM 4: EXACT OBSTRUCTIONS TO UNIVERSAL ANTIDEGRADABILITY PROOFS
+======================================================================
+[T4a PASS] 6-term Bell-pair unital PPT channel N_ext on M_4: exact P^2=P, PT^2=PT, CCNR=3/2,
+           ALL 8 exact minimal polynomials verified (=> -(1-2/sqrt(5)) violation of 2-ext/Right-DSE/Left-DSE),
+           AND exact 36-term separable decomposition of 9*J(N_ext^2) verified!
+[T4b PASS] OpenAI Phi_1 (M_10->M_6) STRICTLY VIOLATES Right-DSE (pure-integer, 1.24s):
+           Tr(J_1^int W_int) = -1114495822 < 0; ALL 4 blocks strictly PSD, min Gershgorin margin = 2475078309 > 0!
+[T4c PASS] Multi-cut Bi-PPT obstruction verified: rho_ext (x) tau_4 is PSD & PPT across all 8 bipartitions
+           of A M_1 M_2 B while achieving Tr(W_Q rho_ext) = -1 < 0!
+
+ALL PURE-STDLIB ZERO-FLOAT CHECKS PASSED IN 6.55s!
+======================================================================
+PURE-STDLIB ZERO-FLOAT VERIFIER (Problem 99 / Hodge (2+3=5) Package)
+Python 3.12.16 | Optimize flag: 2 | Dir: /home/antigravity/openrsi/p99/submission_pkg/submission
+======================================================================
+
+======================================================================
+THEOREM 1: HODGE (2+3=5) NON-EB FAMILY, S_15 GALOIS & d=16/17 SQUARE
+======================================================================
+[T1.1 PASS] Exact integer symmetry M_i^T M_j = M_j^T M_i verified (max|entry|=24).
+[T1.2 PASS] Exact det(C_5) = -20474916615172622389282435584 != 0 -> zero rank-loss points at infinity (x_0=0).
+[T1.3 PASS] Exact T_x1 T_x2 = T_x2 T_x1 & all 6 minors vanish -> Q[x1,x2]/I = Q^15 (no deg<=4 vanishes).
+[T1.4 PASS] Exact squarefree deg-15 F(t) over Q; good primes p=103:[15], p=53:[1,14], p=73:[1,2,5,7] => Gal(F/Q) = S_15.
+[T1.5 PASS] Exact rational LDL^T: J_1 (rk=15/60), J_2 (rk=20/100), Z_{6x10} (rk=45/60, ker=15) PSD & T-invariant PPT.
+[T1.6 PASS] Exact symbolic kernel identity Z_{6x10} * V_{60x15} = 0 (rank 15 = dim ker Z) -> ZERO product vectors in ran(Z)!
+[T1.7 PASS] Exact rational LDL^T confirms H_1 >> 0, H_2 >> 0, G = Phi_1^*(H_2) >> 0 -> zero-leakage TP on M_10 and PPT square on M_16!
+[T1.8 PASS] Independent readback verified certificate_d11.json & certificate_d17_square.json (2.54s).
+
+======================================================================
+THEOREM 3: d <= 12 HODGE CLASSIFICATION & SUPPORT-COLLAPSE NO-GO
+======================================================================
+[T3.1 PASS] Exhaustive d <= 12 Hodge table (6 architectures); ONLY TWO beat product-vector threshold:
+            (a=3, b=5, k1=2, k2=3): 6->10->10, N=15 pts, (dA-1)+(dB-1)=14 < 15
+            (a=4, b=4, k1=2, k2=2): 10->6->10, N=20 pts, (dA-1)+(dB-1)=18 < 20
+[T3.2 PASS] Verified universal support-collapse obstruction & explicit gap across all 440 tuples (3<=a<=12, 3<=b<=10).
+
+======================================================================
+THEOREM 4: EXACT OBSTRUCTIONS TO UNIVERSAL ANTIDEGRADABILITY PROOFS
+======================================================================
+[T4a PASS] 6-term Bell-pair unital PPT channel N_ext on M_4: exact P^2=P, PT^2=PT, CCNR=3/2,
+           ALL 8 exact minimal polynomials verified (=> -(1-2/sqrt(5)) violation of 2-ext/Right-DSE/Left-DSE),
+           AND exact 36-term separable decomposition of 9*J(N_ext^2) verified!
+[T4b PASS] OpenAI Phi_1 (M_10->M_6) STRICTLY VIOLATES Right-DSE (pure-integer, 1.22s):
+           Tr(J_1^int W_int) = -1114495822 < 0; ALL 4 blocks strictly PSD, min Gershgorin margin = 2475078309 > 0!
+[T4c PASS] Multi-cut Bi-PPT obstruction verified: rho_ext (x) tau_4 is PSD & PPT across all 8 bipartitions
+           of A M_1 M_2 B while achieving Tr(W_Q rho_ext) = -1 < 0!
+
+ALL PURE-STDLIB ZERO-FLOAT CHECKS PASSED IN 6.60s!
+
+=== 2. ZERO-FLOAT EXACT 2-EXTENSION VERIFIER (-B, -BO, -BOO) ===
+======================================================================
+ZERO-FLOAT EXACT 2-EXTENSION VERIFIER FOR HODGE (2+3=5) Z_{6x10}
+Python 3.12.16 | Optimize flag: 0
+======================================================================
+[2EXT.1 PASS] Exact integer Z_{6x10} rebuilt (gcd=8748), exact QQ kernel dim = 15 (0.33s).
+[2EXT.2 PASS] Exact rational support spaces H+=180/330, H-=135/270 verified (6.82s).
+[2EXT.3 PASS] Exact rational injectivity rank(V^T Z) = 45 == 45 verified over Q.
+[2EXT.4 PASS] Exact integer PSD floors X_p, X_m >= delta*I verified (delta = 215494/68719476736, 0.58s).
+[2EXT.5 PASS] Exact QQ Kraus tensors W_p, W_m computed & dyadic-enclosed at 2^-44 (2.82s).
+[2EXT.6 PASS] Exact rational residual enclosure (4.33s):
+              ||Delta_hat||_F <= 1.911e-10, ||M-M_hat||*||X|| <= 4.347e-11
+              => EXACT R_ub >= ||Delta_V||_F : R_ub <= 2.346e-10
+[2EXT.7 PASS] Exact integer 1035x1035 Gram G_rat verified (25.22s):
+              Exact rational ||G_V - G_q||_op <= 3.150e-04 < 1/128
+              Exact integer Gershgorin margin on G_rat - (9/128)D_2 - L L^T = 30122951703627401 > 0 => lambda_min(G_V) >= 1/16 EXACTLY!
+[2EXT.8 PASS] EXACT RATIONAL BANACH LIFTING INEQUALITY SATISFIED:
+              ||Delta_V||_F^2 <= 5.502e-20  <  (1/16)*delta^2 = 6.146e-13
+              CERTIFIED SAFETY FACTOR >= 3342x (ZERO FLOATS!)
+
+*** ZERO-FLOAT PROOF COMPLETE: Z_{6x10} ADMITS AN EXACT SYMMETRIC 2-EXTENSION (40.37s) ***
+======================================================================
+ZERO-FLOAT EXACT 2-EXTENSION VERIFIER FOR HODGE (2+3=5) Z_{6x10}
+Python 3.12.16 | Optimize flag: 1
+======================================================================
+[2EXT.1 PASS] Exact integer Z_{6x10} rebuilt (gcd=8748), exact QQ kernel dim = 15 (0.31s).
+[2EXT.2 PASS] Exact rational support spaces H+=180/330, H-=135/270 verified (6.72s).
+[2EXT.3 PASS] Exact rational injectivity rank(V^T Z) = 45 == 45 verified over Q.
+[2EXT.4 PASS] Exact integer PSD floors X_p, X_m >= delta*I verified (delta = 215494/68719476736, 0.58s).
+[2EXT.5 PASS] Exact QQ Kraus tensors W_p, W_m computed & dyadic-enclosed at 2^-44 (2.74s).
+[2EXT.6 PASS] Exact rational residual enclosure (4.47s):
+              ||Delta_hat||_F <= 1.911e-10, ||M-M_hat||*||X|| <= 4.347e-11
+              => EXACT R_ub >= ||Delta_V||_F : R_ub <= 2.346e-10
+[2EXT.7 PASS] Exact integer 1035x1035 Gram G_rat verified (25.62s):
+              Exact rational ||G_V - G_q||_op <= 3.150e-04 < 1/128
+              Exact integer Gershgorin margin on G_rat - (9/128)D_2 - L L^T = 30122951703627401 > 0 => lambda_min(G_V) >= 1/16 EXACTLY!
+[2EXT.8 PASS] EXACT RATIONAL BANACH LIFTING INEQUALITY SATISFIED:
+              ||Delta_V||_F^2 <= 5.502e-20  <  (1/16)*delta^2 = 6.146e-13
+              CERTIFIED SAFETY FACTOR >= 3342x (ZERO FLOATS!)
+
+*** ZERO-FLOAT PROOF COMPLETE: Z_{6x10} ADMITS AN EXACT SYMMETRIC 2-EXTENSION (40.75s) ***
+======================================================================
+ZERO-FLOAT EXACT 2-EXTENSION VERIFIER FOR HODGE (2+3=5) Z_{6x10}
+Python 3.12.16 | Optimize flag: 2
+======================================================================
+[2EXT.1 PASS] Exact integer Z_{6x10} rebuilt (gcd=8748), exact QQ kernel dim = 15 (0.33s).
+[2EXT.2 PASS] Exact rational support spaces H+=180/330, H-=135/270 verified (6.87s).
+[2EXT.3 PASS] Exact rational injectivity rank(V^T Z) = 45 == 45 verified over Q.
+[2EXT.4 PASS] Exact integer PSD floors X_p, X_m >= delta*I verified (delta = 215494/68719476736, 0.58s).
+[2EXT.5 PASS] Exact QQ Kraus tensors W_p, W_m computed & dyadic-enclosed at 2^-44 (2.76s).
+[2EXT.6 PASS] Exact rational residual enclosure (4.34s):
+              ||Delta_hat||_F <= 1.911e-10, ||M-M_hat||*||X|| <= 4.347e-11
+              => EXACT R_ub >= ||Delta_V||_F : R_ub <= 2.346e-10
+[2EXT.7 PASS] Exact integer 1035x1035 Gram G_rat verified (25.49s):
+              Exact rational ||G_V - G_q||_op <= 3.150e-04 < 1/128
+              Exact integer Gershgorin margin on G_rat - (9/128)D_2 - L L^T = 30122951703627401 > 0 => lambda_min(G_V) >= 1/16 EXACTLY!
+[2EXT.8 PASS] EXACT RATIONAL BANACH LIFTING INEQUALITY SATISFIED:
+              ||Delta_V||_F^2 <= 5.502e-20  <  (1/16)*delta^2 = 6.146e-13
+              CERTIFIED SAFETY FACTOR >= 3342x (ZERO FLOATS!)
+
+*** ZERO-FLOAT PROOF COMPLETE: Z_{6x10} ADMITS AN EXACT SYMMETRIC 2-EXTENSION (40.64s) ***
+
+=== 3. SHA-256 CHECKSUMS ===
+301d0d6bc9fa977c3c265e8c3fd910db2f6040c958ad433bcc2656c6f5402fd0  README.md
+c0bd116b27e0b21e1d1feea6f2e63be49dd399fe097e1873ec605ac2f8f8b77c  log.md
+4aefe23bf5d1dc363d9de7997e2e9c212a2a14bd6e36d77eb1a6eda955d894d6  submission/proof.md
+7fc6018dc04f897f0d0e857d12bec7395a41828be0bd6a7beb647feda3167638  submission/verify_all.py
+70cf97f4e3c46f221d2a33bf7463ee4d78c630335b3abc15ff37f37268382f8e  submission/verify_2ext.py
+66e18a4c6551bfa47fdf135cba83ea30cebad25a48057fcc6e7c408a533fdab9  submission/certificate_d11.json
+c348e0aca96c101358f621af81226e7a52931c01d6b4ca4c0ba49057062b6aef  submission/certificate_d17_square.json
+270847f6e87cbf659c35b8812505ded12e5ca308f615a0d4c1a3808fe46a6ca1  submission/right_dse_witness_openai_phi1.json
+f90b56c14ba8cd3b7c44f9b25b90bcfb1a8e8191fec24dc1c410ad547b98a240  submission/hodge23_6x10_2ext_cert.npz
